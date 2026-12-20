@@ -1,0 +1,235 @@
+!DOCTYPE html>
+<html lang="en">
+<head><
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mega Bundles Uganda | Affordable Combo Offers</title>
+<meta name="description" content="Get affordable weekly and monthly MTN and Airtel Uganda combo bundles.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#080e1b;color:white}
+header{background:#111c30;padding:20px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.logo{font-size:25px;font-weight:900;color:#f3c65c}
+.logo span{color:white}
+nav a{color:white;text-decoration:none;margin:10px;font-size:14px}
+.hero{text-align:center;padding:75px 15px;background:radial-gradient(circle at top,#29446d,#080e1b 75%)}
+.hero h1{font-size:40px;margin-bottom:15px}
+.hero p{color:#c6d0df;line-height:1.8}
+.gold{color:#f3c65c}
+.container{max-width:1050px;margin:auto;padding:25px 18px}
+.heading{text-align:center;margin:40px 0 25px;font-size:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:#15233a;border:1px solid #344664;padding:28px;border-radius:18px;text-align:center}
+.card.popular{border:2px solid #f3c65c}
+.price{font-size:37px;font-weight:bold;color:#f3c65c;margin:20px 0}
+.card ul{list-style:none;text-align:left;line-height:2.5;margin:20px auto;max-width:240px;color:#d8e0eb}
+button{background:#f3c65c;color:#101522;border:none;padding:15px;border-radius:9px;font-weight:bold;cursor:pointer;width:100%;font-size:15px}
+button:hover{background:#ffda7a}
+.panel{background:#15233a;border:1px solid #344664;border-radius:15px;padding:25px;max-width:550px;margin:20px auto}
+.panel h3{color:#f3c65c;margin-bottom:15px}
+.panel p{line-height:1.8;color:#d0d9e7}
+label{display:block;margin-top:15px;font-size:14px}
+input,select{width:100%;padding:14px;background:#091426;border:1px solid #3b4d6b;color:white;border-radius:8px;margin-top:8px}
+.small{font-size:12px;color:#9cacc3;margin-top:15px;line-height:1.7}
+footer{background:#111c30;text-align:center;padding:35px 15px;margin-top:40px;color:#aebbd0}
+@media(max-width:500px){.hero h1{font-size:30px}nav{margin-top:10px}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">MEGA <span>BUNDLES</span></div>
+<nav>
+<a href="#home">Home</a>
+<a href="#offers">Packages</a>
+<a href="#order">Order</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<h1>MORE DATA. <span class="gold">MORE VALUE.</span></h1>
+<p>Welcome to Mega Bundles Uganda.<br>
+Affordable internet and communication packages for everyone.</p>
+</section>
+
+<main class="container">
+
+<h2 class="heading" id="offers">CHOOSE YOUR PACKAGE</h2>
+
+<div class="grid">
+
+<div class="card">
+<h2>WEEKLY PACKAGE</h2>
+<div class="price">UGX 10,000</div>
+<h3 class="gold">VALID FOR 7 DAYS</h3>
+<ul>
+<li>✓ <b>8GB</b> Internet Data</li>
+<li>✓ <b>60</b> All-Network Minutes</li>
+<li>✓ <b>100</b> SMS</li>
+<li>✓ 7 Days Validity</li>
+<li>✓ MTN & Airtel options</li>
+</ul>
+<button onclick="choose('Weekly Package|10000|7 Days')">BUY WEEKLY PACKAGE</button>
+</div>
+
+<div class="card popular">
+<h2>MONTHLY PACKAGE</h2>
+<div class="price">UGX 30,000</div>
+<h3 class="gold">VALID FOR 30 DAYS</h3>
+<ul>
+<li>✓ <b>25GB</b> Internet Data</li>
+<li>✓ <b>300</b> All-Network Minutes</li>
+<li>✓ <b>500</b> SMS</li>
+<li>✓ 30 Days Validity</li>
+<li>✓ MTN & Airtel options</li>
+</ul>
+<button onclick="choose('Monthly Package|30000|30 Days')">BUY MONTHLY PACKAGE</button>
+</div>
+
+</div>
+
+<h2 class="heading">HOW IT WORKS</h2>
+<div class="grid">
+<div class="panel">
+<h3>01. Select</h3>
+<p>Choose your preferred bundle package.</p>
+</div>
+<div class="panel">
+<h3>02. Pay</h3>
+<p>Send the package payment to our payment number.</p>
+</div>
+<div class="panel">
+<h3>03. Confirm</h3>
+<p>Enter your transaction reference and order details.</p>
+</div>
+<div class="panel">
+<h3>04. Receive</h3>
+<p>Your order is verified and processed.</p>
+</div>
+</div>
+
+<h2 class="heading" id="order">PLACE YOUR ORDER</h2>
+
+<div class="panel">
+<h3>Order Form</h3>
+
+<label>Select Package</label>
+<select id="package">
+<option value="Weekly Package|10000|7 Days">Weekly - UGX 10,000</option>
+<option value="Monthly Package|30000|30 Days">Monthly - UGX 30,000</option>
+</select>
+
+<label>Select Network</label>
+<select id="network">
+<option>MTN Uganda</option>
+<option>Airtel Uganda</option>
+</select>
+
+<label>Phone Number to Receive Bundle</label>
+<input id="phone" type="tel" placeholder="Enter your phone number">
+
+<label>Payment Transaction Reference</label>
+<input id="reference" placeholder="Enter payment reference">
+
+<button onclick="order()">CONTINUE TO WHATSAPP</button>
+
+<p class="small">Payment and bundle delivery must be verified before an order is marked complete.</p>
+</div>
+
+<div class="panel">
+<h3>PAYMENT DETAILS</h3>
+<p>Send your payment to:</p>
+<h2 class="gold" style="font-size:32px;margin:15px 0">0789233838</h2>
+<p>Pay the exact package amount and enter your payment transaction reference above.</p>
+</div>
+
+<h2 class="heading">SHARE & EARN</h2>
+<div class="panel">
+<h3>Invite Friends & Share the Deals</h3>
+<p>Spread the word about Mega Bundles. Approved promoters can earn commissions on verified sales under the referral programme.</p>
+<button onclick="share()">SHARE MEGA BUNDLES ON WHATSAPP</button>
+</div>
+
+</main>
+
+<footer>
+<h2 class="gold">MEGA BUNDLES UGANDA</h2>
+<p style="margin:12px">MORE DATA. MORE VALUE.</p>
+<p>© 2026 Mega Bundles Uganda. All Rights Reserved.</p>
+</footer>
+
+<script>
+const whatsapp="256789233838";
+
+function choose(value){
+document.getElementById("package").value=value;
+document.getElementById("order").scrollIntoView({behavior:"smooth"});
+}
+
+function order(){
+const p=document.getElementById("package").value.split("|");
+const network=document.getElementById("network").value;
+const phone=document.getElementById("phone").value.trim();
+const reference=document.getElementById("reference").value.trim();
+
+if(!phone||phone.length<9){
+alert("Please enter a valid phone number.");
+return;
+}
+
+if(!reference){
+alert("Please enter your payment transaction reference.");
+return;
+}
+
+const details=p[0]==="Weekly Package"
+?"8GB, 60 All-Network Minutes, 100 SMS"
+:"25GB, 300 All-Network Minutes, 500 SMS";
+
+const message=`HELLO MEGA BUNDLES UGANDA!
+
+I want to purchase a bundle.
+
+PACKAGE: ${p[0]}
+PRICE: UGX ${Number(p[1]).toLocaleString()}
+VALIDITY: ${p[2]}
+BUNDLE DETAILS: ${details}
+NETWORK: ${network}
+RECEIVING PHONE: ${phone}
+PAYMENT REFERENCE: ${reference}
+
+Please verify my payment and process my order.`;
+
+window.open("https://wa.me/"+whatsapp+"?text="+encodeURIComponent(message),"_blank");
+}
+
+function share(){
+const message=`🔥 MEGA BUNDLES UGANDA 🔥
+
+GET MORE FOR LESS!
+
+📅 WEEKLY PACKAGE
+💰 UGX 10,000
+📶 8GB DATA
+📞 60 ALL-NETWORK MINUTES
+✉️ 100 SMS
+⏳ 7 DAYS
+
+🌟 MONTHLY PACKAGE
+💰 UGX 30,000
+📶 25GB DATA
+📞 300 ALL-NETWORK MINUTES
+✉️ 500 SMS
+⏳ 30 DAYS
+
+Available for MTN & Airtel Uganda!
+
+Share this deal with your friends!
+${location.href}`;
+
+window.open("https://wa.me/?text="+encodeURIComponent(message),"_blank");
+}
+</script>
+
+</body>
+</html>
